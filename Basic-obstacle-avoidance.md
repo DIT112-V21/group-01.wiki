@@ -1,4 +1,4 @@
-Obstacle avoidance is a stand-alone functionality on the Alset Vehicle (Arduino board). It avoids crashing into obstacle by reading the front and back sensors of the vehicle.
+Obstacle avoidance is a stand-alone functionality on the Alset Vehicle (Arduino board). It avoids crashing into obstacles by reading the front and back sensors of the vehicle.
 
 Below is the implementation used to test the cars ability to avoid obstacles, running until it reaches a distance of 100m:
 ```CPP
