@@ -1,30 +1,7 @@
 The Basic interface consists of the following:
 
 ## MQTT
-* [Arduino](arduino)
-
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+* Arduino
 
 ### Arduino
 
