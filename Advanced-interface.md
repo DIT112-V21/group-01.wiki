@@ -7,8 +7,6 @@ The Advanced Interface consists of the following:
 * [Drive](#drive)
 * [Joystick](#joystick)
 
-***
-
 ## Driving Screen
  ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
 
