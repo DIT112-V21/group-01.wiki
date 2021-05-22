@@ -2,19 +2,20 @@ WIP
 
 The Advanced Interface consists of the following:
 
+
+
+***
+
 ## Screen
 * [Driving Screen](#driving-screen)
 
-## Functionalities
+## Driving Screen
+ ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
+### Functionalities
 * [Park](#park)
 * [Drive](#drive)
 * [Voice Command](#voice-command)
 * [Joystick](#joystick)
-
-## Driving Screen
- ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
-
-***
 
 ## Park
 In park mode, the user is permitted to leave the driving screen.
