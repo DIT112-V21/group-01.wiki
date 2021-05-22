@@ -28,7 +28,7 @@ In drive mode, the user is prohibited to leave the driving screen.
 5.    Recompile the application without closing the virtual device.
 6.    You should now hear a sound when you press the microphone-button from the drive-screen.
 
-### Problems running it on your AVD?
+Any problems can usually be solved by doing the following steps:
 1. Go to AVD Manager and select "Wipe Data" on your AVD.
 2. Follow "Running on an Android Virtual Device" steps.
 
