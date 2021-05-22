@@ -2,12 +2,16 @@ WIP
 
 The Advanced Interface consists of the following:
 
-
-
-***
-
-## Screen
+## Screens
+* [Login](#login)
+* [Menu](#menu)
 * [Driving Screen](#driving-screen)
+
+## Login Screen
+ ![Login Screen](https://github.com/DIT112-V21/group-01/blob/master/images/loginscreenwiki.png)
+
+### Menu Screen
+  ![Logged in Screen](https://github.com/DIT112-V21/group-01/blob/master/images/usermenuscreenwiki.png)
 
 ## Driving Screen
  ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
