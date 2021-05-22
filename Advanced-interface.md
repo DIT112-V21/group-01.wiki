@@ -3,8 +3,8 @@ WIP
 The Advanced Interface consists of the following:
 
 ## Screens
-* [Login](#login)
-* [Menu](#menu)
+* [Login](#login-screen)
+* [Menu](#menu-screen)
 * [Driving Screen](#driving-screen)
 
 ## Login Screen
