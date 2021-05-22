@@ -9,9 +9,28 @@ The Advanced Interface consists of the following:
 
 ## Login Screen
  ![Login Screen](https://github.com/DIT112-V21/group-01/blob/master/images/loginscreenwiki.png)
+### Functionalities
+* [Logging in](#login)
+* [Debug Mode](#debug-mode)
 
-### Menu Screen
+## Login
+AlSet software supports e-mail and password as proper means for logging in.
+
+## Debug Mode
+This mode allows for faster debugging and should not be used for any other purpose but development.
+
+## Menu Screen
   ![Logged in Screen](https://github.com/DIT112-V21/group-01/blob/master/images/usermenuscreenwiki.png)
+### Functionalities
+* [Sensitivity](#sensitivity)
+* [Drive](#drive-button)
+
+## Sensitivity
+This is where the user selects the desired turning sensitivity of the joystick.
+
+## Drive Button
+Takes the user to the [Drive Screen](#driving-screen).
+
 
 ## Driving Screen
  ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
