@@ -2,7 +2,10 @@ WIP
 
 The Advanced Interface consists of the following:
 
+## Screen
 * [Driving Screen](#driving-screen)
+
+## Functionalities
 * [Park](#park)
 * [Drive](#drive)
 * [Voice Command](#voice-command)
