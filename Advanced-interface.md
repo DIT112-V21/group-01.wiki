@@ -5,7 +5,7 @@ The Advanced Interface consists of the following:
 ## Screens
 * [Login](#login-screen)
 * [Menu](#menu-screen)
-* [Driving Screen](#driving-screen)
+* [Drive Screen](#drive-screen)
 
 ## Login Screen
  ![Login Screen](https://github.com/DIT112-V21/group-01/blob/master/images/loginscreenwiki.png)
@@ -32,7 +32,7 @@ This is where the user selects the desired turning sensitivity of the joystick.
 Takes the user to the [Drive Screen](#driving-screen).
 
 
-## Driving Screen
+## Drive Screen
  ![DrivingScreenDriving](https://github.com/DIT112-V21/group-01/blob/master/images/drivescreendrivingwiki.png)
 ### Functionalities
 * [Park](#park)
