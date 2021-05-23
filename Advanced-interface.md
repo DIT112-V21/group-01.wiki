@@ -3,7 +3,7 @@
 
 The Advanced Interface consists of the following:
 
-## Screens
+# Screens
 * [Login](#login-screen)
 * [Menu](#menu-screen)
 * [Drive Screen](#drive-screen)
