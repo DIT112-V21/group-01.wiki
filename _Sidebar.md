@@ -5,13 +5,13 @@
          <ul>[[User guide]]
          </ul>
       <li>Milestones
-         <ul>[[Basic obstacle avoidance]]
+         <ul>1. [[Basic obstacle avoidance]]
          </ul>
-         <ul>[[Basic interface]]
+         <ul>2. [[Basic interface]]
          </ul>
-         <ul>[[Advanced interface]]
+         <ul>3. [[Advanced interface]]
          </ul>
-         <ul>[[Product operational]]
+         <ul>4. [[Product operational]]
          </ul>
      </li>
 </li>
