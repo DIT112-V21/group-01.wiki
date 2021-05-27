@@ -2,7 +2,7 @@
   <li>[[Home]]
     <ul>
       <li>Installation
-         <ul>[[User Guide]]
+         <ul>[[User guide]]
          </ul>
       <li>Milestones
          <ul>[[Basic obstacle avoidance]]
