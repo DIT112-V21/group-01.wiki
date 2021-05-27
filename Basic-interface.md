@@ -1,14 +1,7 @@
 The Basic interface consists of the following:
 
-* [Functional Requirements](##non-functional-&-functional-requirements)
 * [MQTT](#mqtt)
 * [User Interface](#user-interface)
-
-## Functional Requirements:
-1. There should be a way for the app to display readings from the car’s sensors in a manner that assists with parking.
-2. The app should provide a joystick for manually controlling the car.
-3. The app should provide an option for the user to select between a park mode and a driving mode.
-4. The app should provide a login-screen for the user to access his car.
 
 ## MQTT
 
@@ -171,6 +164,17 @@ The topics for controlling the movement of the car is managed by these methods:
 ```
 
 ## User Interface
+
+### Functional Requirements:
+- There should be a way for the app to display readings from the car’s sensors in a manner that assists with parking.
+- The app should provide a joystick for manually controlling the car.
+- The app should provide an option for the user to select between a park mode and a driving mode.
+- The app should provide a screen for the user to access his car.
+
+### Non-functional Requirements:
+- The system should be easy to use
+- The screen should use a modern design language
+- The screen will not be ugly
 
 The interface had plenty of iterations before it finally gave that feeling of the ultimate driving experience.
 The screens are listed below, the components that were implemented within the Basic Interface Milestone were the following:
