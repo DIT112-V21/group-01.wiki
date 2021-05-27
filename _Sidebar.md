@@ -1,9 +1,8 @@
 <ul>
-  <li>Home
+  <li>Top level page
     <ul>
-      <li>Guides</li>
-      <li>Milestones</li>
-
+      <li>Sub-page</li>
+      <li>Sub-page two</li>
     </ul>
 </li>
 </ul>
