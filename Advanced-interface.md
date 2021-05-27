@@ -1,6 +1,3 @@
-# WIP
-
-
 The Advanced Interface consists of the following:
 
 # Screens
