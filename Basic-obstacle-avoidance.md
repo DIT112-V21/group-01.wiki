@@ -1,7 +1,7 @@
-Obstacle avoidance is a stand-alone functionality on the Alset Vehicle (Arduino board). It avoids obstacles by reading the front and back sensors of the vehicle.
+Obstacle avoidance is a stand-alone functionality on the Alset Vehicle (Arduino board). Obstacles are avoided by reading the front and back sensors of the vehicle.
 
 ### Functional Requirements
-- The car must be able to avoid objects detected by its' sensors.
+- The car must be able to avoid objects detected by its sensors.
 - The car must be able to travel an arbitrary distance while avoiding objects.
 
 Below is the implementation used to test the cars ability to avoid obstacles, running until it reaches a distance of 100m:
