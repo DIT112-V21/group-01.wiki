@@ -1,12 +1,16 @@
-# WIP
-
-
 The Advanced Interface consists of the following:
 
-# Screens
+
+* [Functional Requirements](##non-functional-&-functional-requirements)
 * [Login](#login-screen)
 * [Menu](#menu-screen)
 * [Drive Screen](#drive-screen)
+
+## Functional Requirements:
+1. The car must be able to recognize and respond to voice commands issued via the app.
+2. The joystick shall animate back to to its original position when released
+3. The app should be able to display the camera feed in the emulator.
+4. The app provides haptic feedback (vibration) when the user toggles between park & driving modes.
 
 ## Login Screen
  ![Login Screen](https://github.com/DIT112-V21/group-01/blob/master/images/loginscreenwiki.png)
