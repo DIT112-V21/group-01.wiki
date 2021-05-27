@@ -10,7 +10,7 @@ The Basic interface consists of the following:
 
 ### Arduino
 
-MQTT is used on the Alset Vehicle (Arduino Board) and the Android Application.
+MQTT is used on the Alset Vehicle (Arduino Board), and the Android Application.
 The connection can be configured to connect to any host.
 
 The car subscribes to the following topics:
@@ -96,7 +96,7 @@ public final class SmartCarTopics {
 }
 ```
 
-If the connection is a success the Camera and Speed will be listened to from the Alset Vehicle.
+If the connection is a success, the Camera and Speed will be listened to from the Alset Vehicle.
 ```JAVA
 private final IMqttActionListener mqttConnectionListener = new IMqttActionListener() {
     @Override
@@ -106,7 +106,7 @@ private final IMqttActionListener mqttConnectionListener = new IMqttActionListen
     }
 ```
 
-Both of the subscriptions are handled with the below function:
+Both of those subscriptions are handled with the below function:
 ```JAVA
 @Override
 public void messageArrived(String topic, MqttMessage message) {
@@ -178,9 +178,9 @@ The topics for controlling the movement of the car is managed by these methods:
 
 The interface had plenty of iterations before it finally gave that feeling of the ultimate driving experience.
 The screens are listed below, the components that were implemented within the Basic Interface Milestone were the following:
-[The Park & Drive button](#driving-screen-parked) which is toggled in order to show the Alset Dashboard and control the Alset Vehicle.
-[The Speedometer](#driving-screen-driving) which is shown when the driving is active to highlight the KM/H and the current Power percentage used.
-[The Joystick](#driving-screen-driving) which is the knob seen at the bottom which controls the entire steering of the car.
+[The Park & Drive button](#driving-screen-parked), which is toggled in order to show the Alset Dashboard and control the Alset Vehicle.
+[The Speedometer](#driving-screen-driving), which is shown when the driving is active to highlight the KM/H and the current Power percentage used.
+[The Joystick](#driving-screen-driving), which is the knob seen at the bottom which controls the entire steering of the car.
 
 ### Login Screen
  ![Login Screen](https://github.com/DIT112-V21/group-01/blob/master/images/loginscreenwiki.png)
