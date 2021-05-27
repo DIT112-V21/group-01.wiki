@@ -13,8 +13,9 @@ The Product operational consists of the following:
 
 ### Functional Requirements:
 - The app shall visually display if an obstacle is detected by the cars sensors.
-
+![sensor-activated](https://github.com/DIT112-V21/group-01/blob/master/images/sensoractivatedwiki.png)
 ## Confirming Voice Commands
 
 ### Functional Requirements:
 - The app shall visually display if a voice-command is successfully interpreted.
+![mic-confirmed](https://github.com/DIT112-V21/group-01/blob/master/images/micconfirmedwiki.png)
