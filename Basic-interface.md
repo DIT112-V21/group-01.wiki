@@ -1,7 +1,14 @@
 The Basic interface consists of the following:
 
+* [Functional Requirements](##non-functional-&-functional-requirements)
 * [MQTT](#mqtt)
 * [User Interface](#user-interface)
+
+## Functional Requirements:
+1. There should be a way for the app to display readings from the car’s sensors in a manner that assists with parking.
+2. The app should provide a joystick for manually controlling the car.
+3. The app should provide an option for the user to select between a park mode and a driving mode.
+4. The app should provide a login-screen for the user to access his car.
 
 ## MQTT
 
