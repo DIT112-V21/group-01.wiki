@@ -26,7 +26,7 @@ Welcome to the AlSet Main Menu. This is where you can see an overview of your ca
 
 Additionally, you may tweak the driving sensitivity of your AlSet by choosing from ten different settings on the slider. Five is the default.
 
-**WARNING: Zero is not recommended at all, you will be unable to turn your car at all**
+**WARNING: Zero is not recommended, you will be unable to turn your car at all**
 
 Once you are satisfied with the settings you have provided to the app, they will be saved on the cloud or locally, depending on what login you used. You can then click on ``Drive!`` in order to begin driving!
 
