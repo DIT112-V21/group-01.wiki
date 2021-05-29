@@ -12,6 +12,8 @@ _AlSet was developed on both Windows and MacOS. Therefore, support for these two
 ## Logging in
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/loginscreenwiki.png)
 
+**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
+
 This is the AlSet login page. AlSet takes in a username and password as credentials for your car. These credentials were provided to you upon purchasing your AlSet, but if you are here to try out the functionalities of the car and its authentication features, a demo account has been provided below:
 
 >demouser@alset.com    
@@ -21,8 +23,6 @@ Additionally, you can simply click on ``Debug Mode`` to access the car without a
 
 ## Main Menu
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/usermenuscreenwiki.png)
-
-**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
 
 Welcome to the AlSet Main Menu. This is where you can see an overview of your car and tweak it to your preferences. The battery meter provides an at-a-glance view of your phone's battery in order to ensure that your phone is charged during operation of this vehicle. 
 
