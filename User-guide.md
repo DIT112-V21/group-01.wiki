@@ -7,11 +7,7 @@ Welcome to the official AlSet user guide! In order to ensure a safe, reliable, a
 
 _AlSet was developed on both Windows and MacOS. Therefore, support for these two platforms are provided below to ensure a quality user guide._
 
-## Windows Installation Guide
-Click here to be redirected to the Windows installation guide.
-
-## MacOS Installation Guide
-Click here to be redirected to the MacOS installation guide.
+[Windows/MacOS Installation Guide](https://github.com/DIT112-V21/group-01/wiki/Windows-and-MacOS-Installation-Guide)
 
 ## Logging in
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/loginscreenwiki.png)
@@ -35,6 +31,8 @@ Additionally, you may tweak the driving sensitivity of your AlSet by choosing fr
 Once you are satisfied with the settings you have provided to the app, they will be saved on the cloud or locally, depending on what login you used. You can then click on ``Drive!`` in order to begin driving!
 
 If you would like to log out, click on ![](https://i.imgur.com/FbZK6Qa.png) in the top right corner of the screen.
+
+**NOTE: AlSet does not support more than one active user session. If you forget to logout and you run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
 
 ## Drive Screen
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/drivescreenparkedwiki.png)
