@@ -53,4 +53,6 @@ In order to drive your car, use the joystick and actuate it based off of where y
 - "AlSet, speed X" where X is the speed setting
 - "AlSet, turn left/right"
 
+AlSet also supports obstacle recognition from its high tech proximity sensors. Driving closer to an object will trigger the sensors, causing a visible warning.
+
 Remember to drive safely and follow all rules and regulations!
