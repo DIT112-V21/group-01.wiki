@@ -22,6 +22,8 @@ Additionally, you can simply click on ``Debug Mode`` to access the car without a
 ## Main Menu
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/usermenuscreenwiki.png)
 
+**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
+
 Welcome to the AlSet Main Menu. This is where you can see an overview of your car and tweak it to your preferences. The battery meter provides an at-a-glance view of your phone's battery in order to ensure that your phone is charged during operation of this vehicle. 
 
 Additionally, you may tweak the driving sensitivity of your AlSet by choosing from ten different settings on the slider. Five is the default.
@@ -31,8 +33,6 @@ Additionally, you may tweak the driving sensitivity of your AlSet by choosing fr
 Once you are satisfied with the settings you have provided to the app, they will be saved on the cloud or locally, depending on what login you used. You can then click on ``Drive!`` in order to begin driving!
 
 If you would like to log out, click on ![](https://i.imgur.com/FbZK6Qa.png) in the top right corner of the screen.
-
-**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
 
 ## Drive Screen
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/drivescreenparkedwiki.png)
