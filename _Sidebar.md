@@ -4,7 +4,7 @@
       <li>Installation
          <ul>[[User guide]]
          </ul>
-         <ul>[[Windows/MacOS Installation Guide]]
+         <ul>[[Windows and MacOS Installation Guide]]
          </ul>
       <li>Milestones
          <ul>1. [[Basic obstacle avoidance]]
