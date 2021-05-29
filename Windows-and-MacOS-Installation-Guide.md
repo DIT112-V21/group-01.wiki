@@ -24,7 +24,7 @@ Edit the ``MQTT_HOST`` and ``MQTT_PORT`` to your preferred MQTT host and port.
 6) Done!
 
 ### Running the app itself
-**NOTE: AlSet does not support more than one active user session. If you forget to logout and you run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
+**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout and you run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA and you will have to send a support ticket to the dev team.**
 
 1) Ensure MQTT is up and running
 2) Launch AlSet app, login and change settings as needed, then go to the drive screen.
