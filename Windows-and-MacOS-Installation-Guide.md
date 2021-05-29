@@ -1,5 +1,5 @@
 ## Prerequisites
-To be able to run the app, you'll need a combination of:
+To be able to run the AlSet application, you'll need a combination of:
 - [Android Studio](https://developer.android.com/studio)
 - [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup)
 - MQTT (we suggest [Eclipse Mosquitto](https://mosquitto.org/download/))
