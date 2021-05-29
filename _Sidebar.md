@@ -2,9 +2,10 @@
   <li>[[Home]]
     <ul>
       <li>Installation
-         <ul>[[User guide]]
-         </ul>
          <ul>[[Windows and MacOS Installation Guide]]
+         </ul>
+      <li>AlSet Manual
+         <ul>[[User guide]]
          </ul>
       <li>Milestones
          <ul>1. [[Basic obstacle avoidance]]
