@@ -9,8 +9,10 @@ Download and install all of these first by clicking on their respective links.
 ### MQTT
 By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.hpp`` file with the following structure below in ``arduino/smartcar``.
 
+```
 const auto MQTT_HOST = "host";
 const auto MQTT_PORT = 1883;
+```
 
 Edit the ``MQTT_HOST`` and ``MQTT_PORT`` to your preferred MQTT host and port.
 
