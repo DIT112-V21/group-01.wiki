@@ -1,4 +1,4 @@
-![Alset Logo](https://github.com/DIT112-V21/group-01/blob/master/images/alset.png)
+![Alset Logo](https://github.com/DIT112-V21/group-01/raw/master/images/alset-whiteOutline.svg)
 
 
 ## What Is AlSet?
