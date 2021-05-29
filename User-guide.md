@@ -17,8 +17,8 @@ _AlSet was developed on both Windows and MacOS. Therefore, to ensure a quality u
 
 This is the AlSet login page. AlSet takes in a username and password as credentials for your car. These credentials were provided to you upon purchasing your AlSet, but if you are here to try out the functionalities of the car and its authentication features, a demo account has been provided below:
 
->**Username**: demouser@alset.com    
->**Password**: password
+>**Username**:	demouser@alset.com    
+>**Password**:	password
 
 Additionally, you can simply click on ``Debug Mode`` in order to access the car without any username or password. If this mode is used, all settings will be saved locally, rather than on the cloud.
 
