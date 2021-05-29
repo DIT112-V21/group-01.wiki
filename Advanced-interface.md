@@ -41,6 +41,13 @@ This mode allows for faster debugging and should not be used for any other purpo
 ### Functionalities
 * [Sensitivity](#sensitivity)
 * [Drive](#drive-button)
+* [Battery](#battery)
+
+## Battery
+This is where the user can see the car's battery in order to operate the car safely.
+
+### Functional Requirements:
+- Up to date knowledge of the phone's battery in order to ensure that your phone is charged during operation of this vehicle 
 
 ## Sensitivity
 This is where the user selects the desired turning sensitivity of the joystick.
