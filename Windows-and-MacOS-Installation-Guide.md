@@ -7,14 +7,18 @@ To be able to run the AlSet application, you'll need a combination of:
 Download and install all of these first by clicking on their respective links.
 
 ### MQTT
-By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.hpp`` file with the following structure below in ``arduino/smartcar``:
+By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.properties`` file with the following structure below in ``client``:
 
 ```
-const auto MQTT_HOST = "host";
-const auto MQTT_PORT = 1883;
+MQTT_SERVER_URL="tcp://10.0.2.2:1883"
+MQTT_CLIENT_ID="SmartCar-Android"
+MQTT_USERNAME="android_user"
+MQTT_PASSWORD="android_pass"
+LOGIN_TEST_USERNAME="default@email.com"
+LOGIN_TEST_PASSWORD="password"
 ```
 
-Edit the ``MQTT_HOST`` and ``MQTT_PORT`` to your preferred MQTT host and port.
+Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 
 ### Installing the app itself
 
