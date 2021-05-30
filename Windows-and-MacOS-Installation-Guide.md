@@ -23,14 +23,14 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 ### Installing the app itself
 
 1) Clone or download the master-branch onto your computer.
-2) Launch Android Studio and point it to where you have saved your project.
-3) Go to Build and click Build APK.
-4) Locate the file and transfer it to your Android device.
+2) Launch Android Studio, and point it to where you have saved your project.
+3) Go to Build, and click Build APK.
+4) Locate the file, and transfer it to your Android device.
 5) Install the APK.
 6) Done!
 
 ### Running the app itself
-**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout, and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA. You will have to send a support ticket to the dev team.**
+**_IMPORTANT NOTE:_ AlSet does not support more than one active user session. If you forget to log out and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA. You will have to send a support ticket to the dev team.**
 
 1) Ensure MQTT is up and running.
 2) Launch AlSet app, log in, and change settings as needed, then go to the drive screen.
