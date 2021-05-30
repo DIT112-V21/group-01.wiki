@@ -47,5 +47,6 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 6) You should now hear a sound when you press the microphone button from the drive-screen.
 
 Any problems can usually be solved by doing the following steps:
+
    • Go to AVD Manager, and select "Wipe Data" on your AVD. 
    • Follow the "Running on an Android Virtual Device" steps.
