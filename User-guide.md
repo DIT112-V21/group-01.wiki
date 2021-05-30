@@ -6,7 +6,7 @@ Thank you for choosing our product.
 - Android Studio
 - Android device
 
-_AlSet was developed on both Windows and MacOS. Therefore, to ensure a quality user guide, support for both of these two platforms is provided below._
+_AlSet was developed on both Windows and MacOS. Therefore, to ensure a quality user guide, support for both of these two platforms is provided via the link below._
  
 [Windows/MacOS Installation Guide](https://github.com/DIT112-V21/group-01/wiki/Windows-and-MacOS-Installation-Guide)
 
