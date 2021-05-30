@@ -10,3 +10,7 @@ AlSet is designed to do the following:
 * Give the capability of controlling a vehicle remotely, via an Android application.
 * Drive your vehicle without being physically present in it.
 * Let your own voice guide your car to your transportation-related goals.
+
+## Product Video
+
+Watch AlSet in action. The product video for the AlSet vehicle can be found [here](https://www.youtube.com/watch?v=U5SjewAVq1w).
