@@ -2,10 +2,13 @@
 
 To be able to run the AlSet application, you'll need a combination of:
 - [Android Studio](https://developer.android.com/studio)
+- Android device running Android 9.0+
 - [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup)
 - MQTT (we suggest [Eclipse Mosquitto](https://mosquitto.org/download/))
 
 Download and install all of these first by clicking on their respective links.
+
+Optionally, you can choose to run the app in Android Studio if you do not have an Android device. This requires that you have an Android Emulator. Please consult this [link](https://developer.android.com/studio/run/emulator) for more info.
 
 ## MQTT
 By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.properties`` file with the following structure below in ``client``:
@@ -38,6 +41,8 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 3) Launch SMCE-gd and compile the sketch in ``arduino/smartcar``. Click "Start".
 4) In the AlSet app, set the car to Drive Mode (D).
 5) Enjoy!
+
+
 
 ## Using voice functionality on an Android Virtual Device
 1) Launch your AVD.
