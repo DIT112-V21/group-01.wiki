@@ -1,4 +1,5 @@
 ## Prerequisites
+
 To be able to run the AlSet application, you'll need a combination of:
 - [Android Studio](https://developer.android.com/studio)
 - [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup)
@@ -6,7 +7,7 @@ To be able to run the AlSet application, you'll need a combination of:
 
 Download and install all of these first by clicking on their respective links.
 
-### MQTT
+## MQTT
 By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.properties`` file with the following structure below in ``client``:
 
 ```
@@ -20,7 +21,7 @@ LOGIN_TEST_PASSWORD="password"
 
 Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 
-### Installing the app itself
+## Installing the app itself
 
 1) Clone or download the master-branch onto your computer.
 2) Launch Android Studio, and point it to where you have saved your project.
@@ -29,7 +30,7 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 5) Install the APK.
 6) Done!
 
-### Running the app itself
+## Running the app itself
 **_IMPORTANT NOTE:_ AlSet does not support more than one active user session. If you forget to log out and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA. You will have to send a support ticket to the dev team.**
 
 1) Ensure MQTT is up and running.
@@ -38,7 +39,7 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 4) In the AlSet app, set the car to Drive Mode (D).
 5) Enjoy!
 
-### Using voice functionality on an Android Virtual Device
+## Using voice functionality on an Android Virtual Device
 1) Launch your AVD.
 2) Go to Extended controls.
 3) Select Microphone.
@@ -48,5 +49,6 @@ Edit the ``MQTT_SERVER_URL`` to your preferred MQTT server.
 
 Any problems can usually be solved by doing the following steps:
 
-   • Go to AVD Manager, and select "Wipe Data" on your AVD. 
-   • Follow the "Running on an Android Virtual Device" steps.
+• Go to AVD Manager, and select "Wipe Data" on your AVD.
+
+• Follow the "Running on an Android Virtual Device" steps.
