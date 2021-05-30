@@ -13,7 +13,7 @@ _AlSet was developed on both Windows and MacOS. Therefore, to ensure a quality u
 ## Logging in
 ![](https://github.com/DIT112-V21/group-01/raw/master/images/loginscreenwiki.png)
 
-**IMPORTANT NOTE: AlSet does not support more than one active user session. If you forget to logout, and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA. You will have to send a support ticket to the dev team.**
+**_IMPORTANT NOTE:_  AlSet does not support more than one active user session. If you forget to log out and then run AlSet on a device other than the one you forgot to log out on, your AlSet is considered MIA. You will have to send a support ticket to the dev team.**
 
 This is the AlSet login page. AlSet takes in a username and password as credentials for your car. These credentials were provided to you upon purchasing your AlSet, but if you are here to try out the functionalities of the car and its authentication features, a demo account has been provided below:
 
@@ -40,7 +40,7 @@ If you would like to log out, click on ![](https://i.imgur.com/FbZK6Qa.png) in t
 
 Here is your AlSet. Initially, your car is set to Park Mode, denoted by the P and D icons. A battery meter at the middle provides you with up-to-date knowledge of your phone's battery in order to ensure that your phone is charged during the operation of this vehicle.
 
-Before operating your AlSet, please ensure that the Arduino sketch is compiled and started on SMCE-gd, and that you have set up your MQTT properly. SMCE-gd must run concurrently with the app. Failing to do so will provide you with incomplete functionality of your AlSet. 
+Before operating your AlSet, please ensure that the Arduino sketch is compiled and started on SMCE-gd and that you have set up your MQTT properly. SMCE-gd must run concurrently with the app. Failing to do so will provide you with incomplete functionality of your AlSet. 
 
 If this has all been done, set your car to Drive Mode by clicking on D. You will be greeted with a camera view of your car, as well as a number of different functionalities starting up. 
 
