@@ -8,7 +8,7 @@ To be able to run the AlSet application, you'll need a combination of:
 
 Download and install all of these first by clicking on their respective links.
 
-Optionally, you can choose to run the app in Android Studio if you do not have an Android device. This requires that you have an Android Emulator. Please consult this [link](https://developer.android.com/studio/run/emulator) for more info.
+Optionally, you can choose to run the app in Android Studio if you do not have an Android device. This requires you to have an Android Emulator. Please consult this [link](https://developer.android.com/studio/run/emulator) for more info.
 
 ## MQTT
 By default, AlSet connects to MQTT localhost. However, you can change these settings by creating a ``secrets.properties`` file with the following structure below in ``client``:
